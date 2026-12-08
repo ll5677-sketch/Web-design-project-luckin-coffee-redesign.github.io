@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Luckin Coffee NYC — a student-built showcase site featuring signature drinks, store vibes, and location info." />
+  <title>Home | Luckin Coffee NYC</title>
+
+
+  <link rel="icon" href="images/IMG_3368.PNG" type="image/png" />
+
+  <link rel="stylesheet" href="style/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+ 
+  <a id="top"></a>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        
+        <p class="site-title">Luckin NYC 🦌</p>
+      </div>
+
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="location.html">Location</a></li>
+
+         
+          <li>
+            <button id="theme-toggle" type="button" aria-label="Toggle light and dark theme">
+              🌙 Dark Mode
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      
+      <h1 id="hero-title">New York's Favorite Student Fuel</h1>
+      <p>
+        From late-night study sessions to early morning commutes, experience the “Little Blue Deer” difference.
+        Premium Arabica beans, cashless convenience, and the viral Coconut Latte trend—right in Manhattan.
+      </p>
+      <a href="menu.html" class="btn-cta">View Menu</a>
+    </section>
+
+    <section class="carousel-section" aria-label="Featured photos">
+      <div class="carousel-container">
+        <div class="carousel-track">
+       
+          <div class="carousel-slide">
+            <img src="images/IMG_3357.jpg" alt="Luckin store interior" width="1200" height="800" />
+            <div class="carousel-caption">Modern Atmosphere</div>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="images/IMG_3360.jpg" alt="Coffee drink on display" width="1200" height="800" />
+            <div class="carousel-caption">Signature Drinks</div>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="images/IMG_3359.jpg" alt="Customer holding coffee for grab-and-go" width="1200" height="800" />
+            <div class="carousel-caption">Convenient Pickup</div>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="images/IMG_3358.jpg" alt="Luckin storefront branding in the city" width="1200" height="800" />
+            <div class="carousel-caption">Modern Atmosphere</div>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="images/IMG_3362.jpg" alt="Iced drink close-up" width="1200" height="800" />
+            <div class="carousel-caption">Signature Drinks</div>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="images/IMG_3369.jpg" alt="Luckin logo and brand color detail" width="1200" height="800" />
+            <div class="carousel-caption">Convenient Pickup</div>
+          </div>
+        </div>
+
+        <button class="carousel-btn prev-btn" type="button" aria-label="Previous slide">&#10094;</button>
+        <button class="carousel-btn next-btn" type="button" aria-label="Next slide">&#10095;</button>
+      </div>
+    </section>
+
+    <section class="interaction-zone" aria-labelledby="interaction-title">
+      <h2 id="interaction-title">Can't Decide What to Drink?</h2>
+      <p>
+        Our menu is packed with creative choices. If you’re overwhelmed by finals, let our algorithm pick your daily caffeine fix.
+      </p>
+
+      <button id="recommend-btn" class="btn-cta recommend-btn" type="button">
+        Pick for Me
+      </button>
+
+     
+      <p id="recommendation-result" class="recommendation-result" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="why-title">
+      <h2 id="why-title">Why Luckin?</h2>
+
+      <div class="features-grid">
+        <article class="feature-card">
+        
+          <img
+            src="images/IMG_3357.jpg"
+            srcset="images/IMG_3357.jpg 400w, images/IMG_3357.jpg 800w"
+            sizes="(max-width: 768px) 100vw, 33vw"
+            alt="Luckin Coffee storefront in NYC"
+            width="800"
+            height="533"
+          />
+          <h3>NYC Vibes</h3>
+          <p>
+            A space designed for the fast pace of New York—clean lines, energetic blue, and a calm spot between errands and class.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <img src="images/IMG_3362.jpg" alt="Iced coconut latte" width="800" height="533" />
+          <h3>Innovative Drinks</h3>
+          <p>
+            From the Coconut series to creative seasonal blends, we keep coffee playful, modern, and easy to love.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <img src="images/IMG_3369.jpg" alt="Luckin logo on a blue background" width="800" height="533" />
+          <h3>App Powered</h3>
+          <p>
+            Order ahead, skip the queue, and grab your drink quickly—perfect for students on tight schedules.
+          </p>
+        </article>
+      </div>
+      <div class="page-nav">
+  <a href="menu.html">Next Page →</a>
+</div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Student Showcase. Not an official Luckin Coffee site.</p>
+    <p>Images provided for educational use.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luckin Coffee NYC menu featuring signature drinks, matcha blends, and refreshing smoothies.">
+  <title>Menu | Luckin Coffee NYC</title>
+
+  <link rel="stylesheet" href="style/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <p class="site-title">Luckin NYC 🦌</p>
+      </div>
+
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" class="active" aria-current="page">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="location.html">Location</a></li>
+          <li>
+            <button id="theme-toggle" type="button" aria-label="Toggle light and dark theme">
+              🌙 Dark Mode
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="menu-page">
+    <section class="menu-hero" aria-labelledby="menu-title">
+      <div class="menu-hero-inner">
+        <div class="menu-hero-text">
+          <h1 id="menu-title">Signature Drinks</h1>
+          <p class="menu-subtitle">
+            Built for NYC pace—bold espresso, clean matcha, and refreshers that actually taste good.
+            Start with our featured pick, then explore the rest.
+          </p>
+
+          <div class="menu-hero-actions" aria-label="Menu actions">
+            <a class="menu-cta" href="location.html">Find a Location</a>
+            <a class="menu-cta secondary" href="about.html">Why Luckin?</a>
+          </div>
+
+          <div class="menu-badges" aria-label="Highlights">
+            <span class="badge">Popular</span>
+            <span class="badge">Student-friendly</span>
+            <span class="badge">Grab &amp; Go</span>
+          </div>
+        </div>
+
+        <article class="featured" aria-label="Featured drink">
+          <div class="featured-media">
+            <img
+              src="images/IMG_3362.jpg"
+              alt="Iced Coconut Latte"
+              width="900"
+              height="600"
+              loading="lazy"
+            >
+            <span class="pill">Featured</span>
+          </div>
+
+          <div class="featured-body">
+            <h2 class="featured-title">Iced Coconut Latte</h2>
+            <p class="featured-desc">
+              Creamy coconut meets chilled espresso—smooth, lightly sweet, and dangerously easy to finish.
+              If you’re ordering one drink today, make it this.
+            </p>
+
+            <div class="featured-meta">
+              <span class="price big">$6.45</span>
+              <span class="muted">Best for: quick energy + sweet finish</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="menu-section" aria-labelledby="grid-title">
+      <header class="menu-section-head">
+        <h2 id="grid-title">More to Try</h2>
+        <p class="muted">A short list with strong opinions. Tap a card, pick your vibe.</p>
+      </header>
+
+      <div class="menu-grid menu-grid-polished">
+
+        <article class="menu-item menu-card">
+          <div class="menu-card-top">
+            <img
+              src="images/IMG_3363.jpg"
+              alt="Iced Kyoto Matcha Latte"
+              width="400"
+              height="300"
+              loading="lazy"
+            >
+            <span class="tag">Clean</span>
+          </div>
+
+          <div class="menu-info">
+            <div class="menu-row">
+              <h3 class="menu-name">Iced Kyoto Matcha Latte</h3>
+              <span class="price">$6.45</span>
+            </div>
+            <p class="menu-desc">
+              Earthy Kyoto matcha + silky milk. Bright, calm, and balanced—when you want focus without the sugar crash.
+            </p>
+          </div>
+        </article>
+        <article class="menu-item menu-card">
+          <div class="menu-card-top">
+            <img
+              src="images/IMG_3364.jpg"
+              alt="Iced Toffee Hazelnut Latte"
+              width="400"
+              height="300"
+              loading="lazy"
+            >
+            <span class="tag">Sweet</span>
+          </div>
+
+          <div class="menu-info">
+            <div class="menu-row">
+              <h3 class="menu-name">Iced Toffee Hazelnut Latte</h3>
+              <span class="price">$6.95</span>
+            </div>
+            <p class="menu-desc">
+              Toffee caramel + roasted hazelnut over iced espresso. Cozy flavor, NYC tempo. Treat-yourself energy.
+            </p>
+          </div>
+        </article>
+        <article class="menu-item menu-card">
+          <div class="menu-card-top">
+            <img
+              src="images/IMG_3365.jpg"
+              alt="Vital Kale smoothie"
+              width="400"
+              height="300"
+              loading="lazy"
+            >
+            <span class="tag">Fresh</span>
+          </div>
+
+          <div class="menu-info">
+            <div class="menu-row">
+              <h3 class="menu-name">Vital Kale</h3>
+              <span class="price">$7.95</span>
+            </div>
+            <p class="menu-desc">
+              Kale, apple, pineapple, citrus. A reset button in a cup—great after an all-nighter or before a long day.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="page-nav">
+        <a href="about.html">Next Page →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Student Showcase. Not an official Luckin Coffee site.</p>
+  </footer>
+</body>
+</html>
